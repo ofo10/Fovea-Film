@@ -75,22 +75,24 @@ v9 is new. The Polaroid looks and the light leak haven't had much use on the cam
 and sample photos are welcome.
 
 ## Known limitations
-E-PL3 on body firmware 1.6 only. fovea doesn't support other cameras or versions.
-You need your own copy of the stock firmware, and flashing modified firmware always carries a small risk of bricking the camera.
-Film grain is slow: it adds about 4 to 5 seconds per photo, with the screen dark while it works. Turn it off for normal shooting speed.
-Light leak adds time too. I estimate about 1 to 2 seconds per photo, but it hasn't been measured on the camera yet.
-Live view is a preview, not the final photo. Grain, light leaks and the date stamp only appear in saved photos, and some films look simpler in live view than in the photo.
-The film looks are close, not exact. They're fitted to the E-PL3's own color, so everyday scenes match well, but very saturated colors can drift. MF IR 400, Kodachrome 25 and the XPro films are the weakest matches.
-The date stamp uses the camera's clock, so set the date and time correctly. On vertical photos the date runs up the side, as it did on film.
-RAW+JPEG is untested. The looks are designed for JPEGs.
-The plugin's memory is almost full, so only small features can be added from here.
+
+- **E-PL3 on body firmware 1.6 only.** fovea doesn't support other cameras or versions.
+- **You need your own copy of the stock firmware**, and flashing modified firmware always carries a small risk of bricking the camera.
+- **Film grain is slow:** it adds about 4 to 5 seconds per photo, with the screen dark while it works. Turn it off for normal shooting speed.
+- **Light leak adds time too.** I estimate about 1 to 2 seconds per photo, but it hasn't been measured on the camera yet.
+- **Live view is a preview, not the final photo.** Grain, light leaks and the date stamp only appear in saved photos, and some films look simpler in live view than in the photo.
+- **The film looks are close, not exact.** They're fitted to the E-PL3's own color, so everyday scenes match well, but very saturated colors can drift. MF IR 400, Kodachrome 25 and the XPro films are the weakest matches.
+- **The date stamp uses the camera's clock**, so set the date and time correctly. On vertical photos the date runs up the side, as it did on film.
+- **RAW+JPEG is untested.** The looks are designed for JPEGs.
+- **The plugin's memory is almost full**, so only small features can be added from here.
 
 ## Possible future updates
-Faster light leak and grain, by splitting the work across both of the camera's processor cores.
-A light leak strength setting (subtle / strong).
-A favorites list in the film picker for quick access to the looks you use most.
-Better film accuracy, by refitting looks against real test photos from the camera.
-Freeing up memory to make room for more films or features.
+
+- Faster light leak and grain, by splitting the work across both of the camera's processor cores.
+- A light leak strength setting (subtle / strong).
+- A favorites list in the film picker for quick access to the looks you use most.
+- Better film accuracy, by refitting looks against real test photos from the camera.
+- Freeing up memory to make room for more films or features.
 
 ## Credits and licenses
 
