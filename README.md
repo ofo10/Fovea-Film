@@ -3,8 +3,9 @@ Film simulation mod for the Olympus PEN E-PL3: 120 film looks, Polaroids, light 
 Built on [fovea](https://github.com/leanderkuehnel0/fovea), an open-source E-PL3 firmware mod,
 with film looks from [M-Film](https://github.com/HNGSeries/mfilm-canon-film-simulation).
 
-**[Firmware patcher](https://ofo10.github.io/epl3-film/)** ·
-**[Download the latest release](https://github.com/ofo10/epl3-film/releases/latest)**
+**[Firmware patcher](https://ofo10.github.io/Fovea-Film/)** ·
+**[Download the latest release](https://github.com/ofo10/Fovea-Film/releases/latest)**
+
 
 ## Features
 -Keeps all of Fovea's features 
@@ -39,13 +40,13 @@ other camera or version. If you are not on 1.6 update the camera beforehand
 
 1. **Get the stock firmware** `OLY_E_086_1600_0000_0000.BIN`. It can't be shared here: find it
    yourself (dumps circulate online, or extract it from the Olympus updater).
-2. **Patch it** with the [firmware patcher](https://ofo10.github.io/epl3-film/). It runs
+2.**Patch it** with the [firmware patcher](https://ofo10.github.io/Fovea-Film/). It runs
    in your browser, your file never leaves your computer, and it checks the file before and after
    patching. You get a zip containing `DCOLYMP/E0869999.BIN`.
 3. **Flash it once**: the patcher page has the full steps. In short: full battery, lens off, unzip
    onto a freshly formatted card, hold **OK** while switching on, and wait for the orange lamp to
    finish. Then delete `DCOLYMP` from the card.
-4. **Copy the plugin**: from the [latest release](https://github.com/ofo10/epl3-film/releases/latest),
+4. **Copy the plugin**: from the [latest release](https://github.com/ofo10/Fovea-Film/releases/latest),
    unzip `fovea-v9-sd-card.zip` and copy `FOVEA.BIN` and the `FOVEAART` folder into the root of
    the card.
 
