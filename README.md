@@ -35,7 +35,7 @@ done.
 ## Install
 
 You need an **Olympus PEN E-PL3 on body firmware 1.6** (Setup menu, Firmware). fovea supports no
-other camera or version.
+other camera or version. If you are not on 1.6 update the camera beforehand
 
 1. **Get the stock firmware** `OLY_E_086_1600_0000_0000.BIN`. It can't be shared here: find it
    yourself (dumps circulate online, or extract it from the Olympus updater).
