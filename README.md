@@ -1,5 +1,5 @@
 # Fovea-Film
-<img width="1600" height="5331" alt="123338fa-2bc4-4cbc-9ffd-e4da591daba6" src="https://github.com/user-attachments/assets/fc419613-10ee-4aae-9857-915399116061" />
+<img width="1600" height="5331" alt="748700435-fc419613-10ee-4aae-9857-915399116061" src="https://github.com/user-attachments/assets/f6be0fd2-81bc-43bc-a19f-b86b9bc32c2d" />
 
 Film simulation mod for the Olympus PEN E-PL3: 161 film looks, Polaroids, light leaks and a date stamp, built on fovea. Includes a browser patcher for the firmware.
 
