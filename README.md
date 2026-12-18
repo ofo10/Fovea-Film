@@ -1,5 +1,9 @@
 # Fovea-Film
-<img width="2400" height="7368" alt="748700435-fc419613-10ee-4aae-9857-915399116061" src="https://github.com/user-attachments/assets/051b32eb-c457-43d0-a1e4-dbb636ddd07b" />
+<img width="2400" height="1776" alt="fovea-1-picker-favorites" src="https://github.com/user-attachments/assets/a7933685-40fe-4a7b-af3e-6bd7d106e8d9" />
+<img width="2400" height="1730" alt="fovea-2-film-looks" src="https://github.com/user-attachments/assets/2fe2d3d1-7fd7-4753-b84e-b0ed73579b69" />
+<img width="2400" height="1552" alt="fovea-3-extras" src="https://github.com/user-attachments/assets/1eba6167-7b82-48d7-8c55-38b6ea0b056f" />
+<img width="2400" height="2470" alt="fovea-4-xpan-zebra-date-leak" src="https://github.com/user-attachments/assets/6556e9c3-abb8-4544-88a1-fb4813f3ef99" />
+
 
 Film simulation mod for the Olympus PEN E-PL3: 161 film looks, Polaroids, light leaks and a date stamp, built on fovea. Includes a browser patcher for the firmware.
 
